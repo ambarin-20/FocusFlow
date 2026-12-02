@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "focusflow-95dc9",
+          "appId": "1:1037601121850:android:b8e355ac23069fdc44b703",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "focusflow-95dc9",
+          "configurations": {
+            "android": "1:1037601121850:android:b8e355ac23069fdc44b703",
+            "ios": "1:1037601121850:ios:75addcad8f9a449544b703",
+            "web": "1:1037601121850:web:a986a1f8d6877de944b703",
+            "windows": "1:1037601121850:web:653371089a74676f44b703"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
